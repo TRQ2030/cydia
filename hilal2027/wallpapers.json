@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-29T04:20:00+03:00",
+  "wallpapers": [
+    {
+      "id": "amoled_01",
+      "category_id": "amoled",
+      "category": "AMOLED",
+      "title": "سماء الهلال السوداء",
+      "image_url": "https://raw.githubusercontent.com/TRQ2030/cydia/master/1.jpg",
+      "is_new": true
+    },
+    {
+      "id": "amoled_02",
+      "category_id": "amoled",
+      "category": "AMOLED",
+      "title": "شعار داكن 4K",
+      "image_url": "https://raw.githubusercontent.com/TRQ2030/cydia/master/2.jpg",
+      "is_new": false
+    },
+    {
+      "id": "night_01",
+      "category_id": "night",
+      "category": "هلال الليل",
+      "title": "هلال الليل",
+      "image_url": "https://raw.githubusercontent.com/TRQ2030/cydia/master/3.jpg",
+      "is_new": true
+    },
+    {
+      "id": "vip_01",
+      "category_id": "vip_champions",
+      "category": "إصدارات البطولات",
+      "title": "ليلة التتويج",
+      "image_url": "https://raw.githubusercontent.com/TRQ2030/cydia/master/4.jpg",
+      "is_new": true
+    }
+  ]
+}
