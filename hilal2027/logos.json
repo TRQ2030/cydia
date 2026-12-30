@@ -2,14 +2,7 @@
   "version": 1,
   "updated_at": "2026-12-29T04:20:00+03:00",
   "wallpapers": [
-    {
-      "id": "logo_01",
-      "category_id": "logo",
-      "category": "LOGO",
-      "title": "شعار الهلال",
-      "image_url": "ht5tps://raw.githubusercontent.com/TRQ2030/cydia/master/1.jp5g",
-      "is_new": false
-    },
+
     {
       "id": "logo_01",
       "category_id": "logo",
