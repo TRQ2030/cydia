@@ -3,6 +3,18 @@
   "updated_at": "2026-12-29T04:20:00+03:00",
   "categories": [
     {
+      "id": "logo",
+      "title": "خلفيات الشعار",
+      "cover_url": "https://raw.githubusercontent.com/TRQ2030/cydia/refs/heads/master/hilal2027/logoo.png",
+      "wallpapers_url": "https://raw.githubusercontent.com/TRQ2030/cydia/refs/heads/master/hilal2027/logos.json",
+      "count": 1,
+      "updated_at": "2026-12-29",
+      "is_locked": false,
+      "lock_mode": "none",
+      "unlock_until": " ",
+      "lock_message": " "
+    },
+    {
       "id": "amoled",
       "title": "AMOLED",
       "cover_url": "https://raw.githubusercontent.com/TRQ2030/cydia/master/9.jpg",
@@ -37,19 +49,8 @@
       "lock_mode": "rewarded",
       "unlock_until": "2027-01-15T00:00:00+03:00",
       "lock_message": "شاهد إعلانًا لفتح هذا القسم أو انتظر إتاحته"
-    },
-        {
-      "id": "logo",
-      "title": "خلفيات الشعار",
-      "cover_url": "https://raw.githubusercontent.com/TRQ2030/cydia/master/11.jpg",
-      "wallpapers_url": "https://raw.githubusercontent.com/TRQ2030/cydia/refs/heads/master/hilal2027/logos.json",
-      "count": 1,
-      "updated_at": "2026-12-29",
-      "is_locked": false,
-      "lock_mode": "none",
-      "unlock_until": " ",
-      "lock_message": " "
     }
+        
   ]
 }
 
