@@ -4,8 +4,8 @@
   "categories": [
     {
       "id": "logo",
-      "title": "خلفيات الشعار",
-      "cover_url": "https://raw.githubusercontent.com/TRQ2030/cydia/refs/heads/master/hilal2027/logoo.png",
+      "title": "خلفيات شعار الهلال",
+      "cover_url": "https://raw.githubusercontent.com/TRQ2030/cydia/refs/heads/master/hilal2027/logoo.jpg",
       "wallpapers_url": "https://raw.githubusercontent.com/TRQ2030/cydia/refs/heads/master/hilal2027/logos.json",
       "count": 1,
       "updated_at": "2026-12-29",
@@ -16,8 +16,8 @@
     },
     {
       "id": "salem",
-      "title": "Salem",
-      "cover_url": "https://raw.githubusercontent.com/TRQ2030/cydia/master/9.jpg",
+      "title": "خلفيات سالم الدوسري",
+      "cover_url": "https://raw.githubusercontent.com/TRQ2030/cydia/refs/heads/master/hilal2027/salem.jpg",
       "wallpapers_url": "https://raw.githubusercontent.com/TRQ2030/cydia/refs/heads/master/hilal2027/salem.json",
       "count": 2,
       "updated_at": "2026-12-29",
