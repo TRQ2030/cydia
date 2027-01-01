@@ -15,41 +15,55 @@
       "lock_message": " "
     },
     {
+      "id": "salem",
+      "title": "خلفيات سالم الدوسري",
+      "cover_url": "https://raw.githubusercontent.com/TRQ2030/cydia/refs/heads/master/hilal2027/salem.png",
+      "wallpapers_url": "https://raw.githubusercontent.com/TRQ2030/cydia/refs/heads/master/hilal2027/salem.json",
+      "count": 2,
+      "updated_at": "2026-12-29",
+      "is_locked": false,
+      "lock_mode": "none",
+      "unlock_until": "",
+      "lock_message": "قريبا"
+    },
+    {
       "id": "bono",
       "title": "خلفيات ياسين بونو",
       "cover_url": "https://raw.githubusercontent.com/TRQ2030/cydia/refs/heads/master/hilal2027/bono.png",
       "wallpapers_url": "https://raw.githubusercontent.com/TRQ2030/cydia/refs/heads/master/hilal2027/bono.json",
       "count": 2,
       "updated_at": "2026-12-29",
-      "is_locked": false,
+      "is_locked": true,
       "lock_mode": "none",
       "unlock_until": "",
-      "lock_message": ""
+      "lock_message": "قريبا"
     },
     {
-      "id": "night",
-      "title": "هلال الليل",
-      "cover_url": "https://raw.githubusercontent.com/TRQ2030/cydia/master/10.jpg",
-      "wallpapers_url": "https://raw.githubusercontent.com/TRQ2030/cydia/refs/heads/master/hilal2027/wallpapers.json",
-      "count": 1,
-      "updated_at": "2026-12-29",
-      "is_locked": false,
-      "lock_mode": "none",
-      "unlock_until": "",
-      "lock_message": ""
-    },
-    {
-      "id": "vip_champions",
-      "title": "إصدارات البطولات",
-      "cover_url": "https://raw.githubusercontent.com/TRQ2030/cydia/master/11.jpg",
-      "wallpapers_url": "https://raw.githubusercontent.com/TRQ2030/cydia/refs/heads/master/hilal2027/wallpapers.json",
-      "count": 1,
+      "id": "nives",
+      "title": "خلفيات روبن نيفيز",
+      "cover_url": "https://raw.githubusercontent.com/TRQ2030/cydia/refs/heads/master/hilal2027/nives.png",
+      "wallpapers_url": "https://raw.githubusercontent.com/TRQ2030/cydia/refs/heads/master/hilal2027/nives.json",
+      "count": 2,
       "updated_at": "2026-12-29",
       "is_locked": true,
       "lock_mode": "rewardedgg",
       "unlock_until": "2027-01-15T00:00:00+03:00",
-      "lock_message": "شاهد إعلانًا لفتح هذا القسم أو انتظر إتاحته"
+      "lock_message": "قريبا"
+    },
+    {
+      "id": "sergi",
+      "title": "خلفيات سيرجي سافيتش",
+      "cover_url": "https://raw.githubusercontent.com/TRQ2030/cydia/refs/heads/master/hilal2027/sergi.png",
+      "wallpapers_url": "https://raw.githubusercontent.com/TRQ2030/cydia/refs/heads/master/hilal2027/sergi.json",
+      "count": 2,
+      "updated_at": "2026-12-29",
+      "is_locked": true,
+      "lock_mode": "rewardedgg",
+      "unlock_until": "2027-01-15T00:00:00+03:00",
+      "lock_message": "قريبا"
     }
+
+    
         
   ]
 }
