@@ -15,10 +15,10 @@
       "lock_message": " "
     },
     {
-      "id": "salem",
-      "title": "خلفيات سالم الدوسري",
-      "cover_url": "https://raw.githubusercontent.com/TRQ2030/cydia/refs/heads/master/hilal2027/salem.jpg",
-      "wallpapers_url": "https://raw.githubusercontent.com/TRQ2030/cydia/refs/heads/master/hilal2027/salem.json",
+      "id": "bono",
+      "title": "خلفيات ياسين بونو",
+      "cover_url": "https://raw.githubusercontent.com/TRQ2030/cydia/refs/heads/master/hilal2027/bono.png",
+      "wallpapers_url": "https://raw.githubusercontent.com/TRQ2030/cydia/refs/heads/master/hilal2027/bono.json",
       "count": 2,
       "updated_at": "2026-12-29",
       "is_locked": false,
