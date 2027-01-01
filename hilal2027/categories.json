@@ -21,8 +21,8 @@
       "wallpapers_url": "https://raw.githubusercontent.com/TRQ2030/cydia/refs/heads/master/hilal2027/salem.json",
       "count": 2,
       "updated_at": "2026-12-29",
-      "is_locked": false,
-      "lock_mode": "none",
+      "is_locked": true,
+      "lock_mode": "rewarded",
       "unlock_until": "",
       "lock_message": "قريبا"
     },
@@ -34,7 +34,7 @@
       "count": 2,
       "updated_at": "2026-12-29",
       "is_locked": true,
-      "lock_mode": "none",
+      "lock_mode": "rewarded",
       "unlock_until": "",
       "lock_message": "قريبا"
     },
